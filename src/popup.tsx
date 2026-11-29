@@ -64,10 +64,10 @@ function Popup() {
         rel="noopener noreferrer"
       >
         <div class="flex gap-1 font-medium text-neutral-200">
-          <div>Delm</div>
+          <div>Try my Shopify app</div>
           <div>↗</div>
         </div>
-        <div>Show estimated delivery dates to drive conversions.</div>
+        <div>Display estimated delivery dates with Delm.</div>
       </a>
     </div>
   )
