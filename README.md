@@ -13,7 +13,6 @@
   <img src="https://raw.githubusercontent.com/tobiasdalhof/sidekick-remover/main/.github/screenshot.png" alt="Sidekick Remover screenshot">
 </div>
 
-
 ## Why?
 
 Nothing against Sidekick. I'm sure it's useful for many merchants, but not everyone needs or wants a floating chat bar following them around Shopify Admin.
@@ -54,16 +53,19 @@ Open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, a
 
 Requires Firefox 142 or later. Temporary add-ons are removed when Firefox restarts.
 
-### Building
+### Commands
 
-| Command          | Description                                                                  |
-| ---------------- | ---------------------------------------------------------------------------- |
-| `pnpm dev`       | Watch for changes and automatically rebuild the extension.                   |
-| `pnpm build`     | Type-check and create a production build.                                    |
-| `pnpm typecheck` | Check TypeScript types without building.                                     |
-| `pnpm lint`      | Check for ESLint errors.                                                     |
-| `pnpm lint:fix`  | Automatically fix ESLint errors where possible.                              |
-| `pnpm zip`       | Create a production build and package it as `extension.zip` (requires `7z`). |
+| Command             | Description                                                                  |
+| ------------------- | ---------------------------------------------------------------------------- |
+| `pnpm dev`          | Watch for changes and automatically rebuild the extension.                   |
+| `pnpm build`        | Type-check and create a production build.                                    |
+| `pnpm typecheck`    | Check TypeScript types without building.                                     |
+| `pnpm lint`         | Check for lint issues with Oxlint.                                           |
+| `pnpm lint:fix`     | Fix lint issues with Oxlint where possible.                                  |
+| `pnpm format`       | Format files in place with Oxfmt.                                            |
+| `pnpm format:check` | Check formatting with Oxfmt without changing files.                          |
+| `pnpm check`        | Run type checking, linting, and formatting checks without changing files.    |
+| `pnpm zip`          | Create a production build and package it as `extension.zip` (requires `7z`). |
 
 ## License
 

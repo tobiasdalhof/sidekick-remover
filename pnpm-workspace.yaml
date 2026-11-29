@@ -1,2 +1,3 @@
 minimumReleaseAgeExclude:
   - preact@11.0.1
+  - '@dalhof/oxc-config@0.1.3'
