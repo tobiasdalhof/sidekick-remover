@@ -12,18 +12,16 @@
     "check": "pnpm typecheck && pnpm lint && pnpm format:check",
     "zip": "pnpm build && 7z a extension.zip ./extension/*"
   },
-  "dependencies": {
-    "preact": "^11.0.1"
-  },
   "devDependencies": {
     "@dalhof/oxc-config": "^0.1.3",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/chrome": "^0.3.6",
-    "@types/node": "^26.6.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/chrome": "^0.3.9",
+    "@types/node": "^26.6.11",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
-    "tailwindcss": "^4.3.3",
-    "typescript": "^6.0.3",
-    "vite": "^8.3.5"
+    "preact": "^11.2.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
   }
 }
