@@ -1,4 +1,4 @@
-(() => {
+;(() => {
   const style = document.createElement('style')
   style.textContent = `
     /* Keep the footer and pagination, but hide the Sidekick outlet */
@@ -22,7 +22,7 @@
     }
   }
 
-  chrome.storage.onChanged.addListener((changes) => {
+  chrome.storage.onChanged.addListener(changes => {
     if (changes.enabled) {
       setEnabled(changes.enabled.newValue !== false)
     }

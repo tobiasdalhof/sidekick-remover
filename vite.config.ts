@@ -12,9 +12,11 @@ export default defineConfig({
       async buildStart() {
         const outDir = resolve(import.meta.dirname, 'extension')
         const entries = await readdir(outDir)
-        await Promise.all(entries.filter(entry => !['manifest.json', 'icons'].includes(entry)).map(entry =>
-          rm(resolve(outDir, entry), { recursive: true, force: true }),
-        ))
+        await Promise.all(
+          entries
+            .filter(entry => !['manifest.json', 'icons'].includes(entry))
+            .map(entry => rm(resolve(outDir, entry), { recursive: true, force: true })),
+        )
       },
     },
   ],
