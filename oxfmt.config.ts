@@ -1,5 +1,3 @@
 import { defineConfig } from '@dalhof/oxc-config/oxfmt'
 
-export default defineConfig({
-  ignorePatterns: ['extension/**'],
-})
+export default defineConfig()

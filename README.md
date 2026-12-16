@@ -46,11 +46,11 @@ Development requires [Node.js](https://nodejs.org/) and [pnpm](https://pnpm.io/)
 
 ### Chrome
 
-Open `chrome://extensions/`, enable **Developer mode**, click **Load unpacked**, and select the `extension` directory.
+Open `chrome://extensions/`, enable **Developer mode**, click **Load unpacked**, and select the `dist` directory.
 
 ### Firefox
 
-Open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, and select `extension/manifest.json`.
+Open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, and select `dist/manifest.json`.
 
 Requires Firefox 142 or later. Temporary add-ons are removed when Firefox restarts.
 
@@ -59,7 +59,7 @@ Requires Firefox 142 or later. Temporary add-ons are removed when Firefox restar
 | Command | Description |
 | --- | --- |
 | `pnpm dev` | Watch for changes and automatically rebuild the extension. |
-| `pnpm build` | Type-check and create a production build. |
+| `pnpm build` | Type-check and create a production build in `dist/`. |
 | `pnpm typecheck` | Check TypeScript types without building. |
 | `pnpm lint` | Check for lint issues with Oxlint. |
 | `pnpm lint:fix` | Fix lint issues with Oxlint where possible. |
@@ -67,6 +67,7 @@ Requires Firefox 142 or later. Temporary add-ons are removed when Firefox restar
 | `pnpm format:check` | Check formatting with Oxfmt without changing files. |
 | `pnpm check` | Run type checking, linting, and formatting checks without changing files. |
 | `pnpm zip` | Create a production build and package it as `extension.zip` (requires `7z`). |
+| `pnpm clean` | Remove `dist/` and `extension.zip`. |
 
 ## License
 

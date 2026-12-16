@@ -2,15 +2,16 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite build --watch",
-    "build": "tsc --noEmit && vite build",
+    "dev": "pnpm run clean && vite build --watch",
+    "build": "pnpm run clean && tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint .",
     "lint:fix": "oxlint --fix .",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "check": "pnpm typecheck && pnpm lint && pnpm format:check",
-    "zip": "pnpm build && 7z a extension.zip ./extension/*"
+    "zip": "pnpm run build && 7z a extension.zip \"./dist/*\"",
+    "clean": "node scripts/clean.mjs"
   },
   "devDependencies": {
     "@dalhof/oxc-config": "^0.1.5",
