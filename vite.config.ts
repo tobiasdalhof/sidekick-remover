@@ -1,4 +1,4 @@
-import { readdir, rm } from 'node:fs/promises'
+import { copyFile, readdir, rm } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
@@ -7,7 +7,7 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
     {
-      name: 'clean-extension-output',
+      name: 'prepare-extension-output',
       apply: 'build',
       async buildStart() {
         const outDir = resolve(import.meta.dirname, 'extension')
@@ -16,6 +16,10 @@ export default defineConfig({
           entries
             .filter(entry => !['manifest.json', 'icons'].includes(entry))
             .map(entry => rm(resolve(outDir, entry), { recursive: true, force: true })),
+        )
+        await copyFile(
+          resolve(import.meta.dirname, 'node_modules/@fontsource-variable/inter/LICENSE'),
+          resolve(outDir, 'Inter-LICENSE.txt'),
         )
       },
     },
