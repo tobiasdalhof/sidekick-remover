@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Sidekick Remover - Remove Shopify Sidekick",
-  "version": "0.1.5",
-  "description": "A browser extension that removes the floating Sidekick chat bar from Shopify Admin.",
+  "name": "Sidekick Remover",
+  "version": "1.0.0",
+  "description": "Hide the floating Sidekick chat bar in Shopify Admin.",
   "browser_specific_settings": {
     "gecko": {
       "id": "sidekick-remover@tobiasdalhof.github.io",
@@ -22,7 +22,6 @@
   },
   "permissions": ["storage"],
   "action": {
-    "default_title": "Sidekick Remover",
     "default_popup": "popup.html"
   },
   "content_scripts": [
