@@ -1,16 +1,17 @@
 <div align="center">
-  <a href="#sidekick-remover"><img src="https://raw.githubusercontent.com/tobiasdalhof/sidekick-remover/main/extension/icons/icon64.png" alt="Sidekick Remover" width="64" height="64"></a>
+  <a href="#sidekick-remover"><img src=".github/logo.svg" alt="Sidekick Remover" width="64" height="64"></a>
 
   <h1>Sidekick Remover</h1>
 
   <p>A browser extension that removes the floating Sidekick chat bar from Shopify Admin.</p>
 
   <p>
-    <a href="https://chromewebstore.google.com/detail/sidekick-remover/lneifodgmhfelpffdkemfgeaogcpkcjn"><img src="https://img.shields.io/chrome-web-store/v/lneifodgmhfelpffdkemfgeaogcpkcjn?style=for-the-badge&logo=google-chrome&logoColor=white&label=Chrome" alt="Chrome Web Store version"></a>
-    <a href="https://addons.mozilla.org/en-US/firefox/addon/sidekick-remover/"><img src="https://img.shields.io/amo/v/sidekick-remover?style=for-the-badge&logo=firefoxbrowser&logoColor=white&label=Firefox" alt="Firefox Add-ons version"></a>
+    <a href="https://chromewebstore.google.com/detail/sidekick-remover/lneifodgmhfelpffdkemfgeaogcpkcjn"><img src="https://img.shields.io/chrome-web-store/v/lneifodgmhfelpffdkemfgeaogcpkcjn?style=flat-square&logo=googlechrome&logoColor=B794FF&label=Chrome&labelColor=25232E&color=25232E" alt="Chrome Web Store version"></a>
+    &nbsp;
+    <a href="https://addons.mozilla.org/en-US/firefox/addon/sidekick-remover/"><img src="https://img.shields.io/amo/v/sidekick-remover?style=flat-square&logo=firefoxbrowser&logoColor=B794FF&label=Firefox&labelColor=25232E&color=25232E" alt="Firefox Add-ons version"></a>
   </p>
 
-  <img src="https://raw.githubusercontent.com/tobiasdalhof/sidekick-remover/main/.github/screenshot.png" alt="Sidekick Remover screenshot">
+  <img src=".github/screenshot.png" alt="Sidekick Remover screenshot">
 </div>
 
 ## Why?
@@ -55,17 +56,17 @@ Requires Firefox 142 or later. Temporary add-ons are removed when Firefox restar
 
 ### Commands
 
-| Command             | Description                                                                  |
-| ------------------- | ---------------------------------------------------------------------------- |
-| `pnpm dev`          | Watch for changes and automatically rebuild the extension.                   |
-| `pnpm build`        | Type-check and create a production build.                                    |
-| `pnpm typecheck`    | Check TypeScript types without building.                                     |
-| `pnpm lint`         | Check for lint issues with Oxlint.                                           |
-| `pnpm lint:fix`     | Fix lint issues with Oxlint where possible.                                  |
-| `pnpm format`       | Format files in place with Oxfmt.                                            |
-| `pnpm format:check` | Check formatting with Oxfmt without changing files.                          |
-| `pnpm check`        | Run type checking, linting, and formatting checks without changing files.    |
-| `pnpm zip`          | Create a production build and package it as `extension.zip` (requires `7z`). |
+| Command | Description |
+| --- | --- |
+| `pnpm dev` | Watch for changes and automatically rebuild the extension. |
+| `pnpm build` | Type-check and create a production build. |
+| `pnpm typecheck` | Check TypeScript types without building. |
+| `pnpm lint` | Check for lint issues with Oxlint. |
+| `pnpm lint:fix` | Fix lint issues with Oxlint where possible. |
+| `pnpm format` | Format files in place with Oxfmt. |
+| `pnpm format:check` | Check formatting with Oxfmt without changing files. |
+| `pnpm check` | Run type checking, linting, and formatting checks without changing files. |
+| `pnpm zip` | Create a production build and package it as `extension.zip` (requires `7z`). |
 
 ## License
 
